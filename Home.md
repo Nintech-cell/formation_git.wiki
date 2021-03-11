@@ -20,3 +20,6 @@ git commit -m "Mon premier commit"
 
 # ##Envoi sur le repository distant
 git push
+
+##Annuler des modifications
+git checkout -- + nom du document
